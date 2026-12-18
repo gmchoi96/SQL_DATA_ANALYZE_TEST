@@ -1,0 +1,16 @@
+week_start,device_type,checkout_sessions,purchase_sessions,checkout_to_purchase_pct
+2026-09-28,Mobile_App,26,17,65.38
+2026-09-28,Mobile_Web,5,2,40.0
+2026-09-28,PC_Web,10,4,40.0
+2026-10-05,Mobile_App,48,38,79.17
+2026-10-05,Mobile_Web,24,17,70.83
+2026-10-05,PC_Web,14,9,64.29
+2026-10-12,Mobile_App,52,43,82.69
+2026-10-12,Mobile_Web,24,4,16.67
+2026-10-12,PC_Web,15,9,60.0
+2026-10-19,Mobile_App,53,37,69.81
+2026-10-19,Mobile_Web,16,5,31.25
+2026-10-19,PC_Web,18,11,61.11
+2026-10-26,Mobile_App,44,36,81.82
+2026-10-26,Mobile_Web,15,8,53.33
+2026-10-26,PC_Web,11,9,81.82

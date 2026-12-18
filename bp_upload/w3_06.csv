@@ -1,0 +1,3 @@
+session_group,sum(has_view),sum(has_purchase),pct_session
+New_session,1550,364,23.4839
+Returning_session,1764,334,18.9342

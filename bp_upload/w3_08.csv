@@ -1,0 +1,4 @@
+device_type,converted_sessions,avg_minutes_to_buy,median_minutes_to_buy
+Mobile_App,475,19.0,19.0
+Mobile_Web,109,19.0,19.0
+PC_Web,114,19.0,19.0

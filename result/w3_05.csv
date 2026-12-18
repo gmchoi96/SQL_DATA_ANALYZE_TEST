@@ -1,0 +1,4 @@
+device_type,view_count,a_t_c_count,view_to_cart_pct,checkout_count,cart_to_checkout_pct,purchase_count,checkout_to_pur_pct,overall_cvr_pct
+Mobile_App,1659,845,50.93,613,72.54,475,77.49,28.63
+PC_Web,705,281,39.86,188,66.90,114,60.64,16.17
+Mobile_Web,950,387,40.74,220,56.85,109,49.55,11.47

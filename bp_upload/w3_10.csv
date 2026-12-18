@@ -1,0 +1,16 @@
+acquisition_channel,device_type,total_orders,cancelled_orders,cancel_rate_pct,cancelled_amount
+Instagram_Ad,PC_Web,22,3,13.64,411000
+Organic,Mobile_Web,26,3,11.54,858000
+Organic,PC_Web,41,4,9.76,628000
+Referral,Mobile_App,53,5,9.43,1017000
+Organic,Mobile_App,158,14,8.86,2856000
+Instagram_Ad,Mobile_Web,23,2,8.7,1725000
+YouTube_Influencer,Mobile_App,60,5,8.33,2903000
+Instagram_Ad,Mobile_App,96,7,7.29,1277000
+YouTube_Influencer,Mobile_Web,14,1,7.14,156000
+Referral,Mobile_Web,15,1,6.67,120000
+Naver_Search,Mobile_Web,31,2,6.45,258000
+Naver_Search,Mobile_App,108,6,5.56,358000
+Referral,PC_Web,15,0,0.0,0
+YouTube_Influencer,PC_Web,15,0,0.0,0
+Naver_Search,PC_Web,21,0,0.0,0
